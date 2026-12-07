@@ -13,7 +13,7 @@ window.INVITE = {
   mapLink: "https://maps.app.goo.gl/26aKAUG8PLrpBLVt6",
 
   hashtag: "#HarikrishnanNiranjanaWedding",
-  blessing: "With the blessings of our families",
+  blessing: "We would be honoured by your presence and seek only your blessings.",
   music: "audio/music.mp3",
 
   contact: { name: "Anilkumar G", phone: "+919446493573", whatsapp: "919446493573", display: "+91 94464 93573" },
