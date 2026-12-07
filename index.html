@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harikrishnan &amp; Niranjana | Wedding Reception</title>
+<meta name="description" content="Harikrishnan and Niranjana invite you to their wedding reception on Tuesday, 2 February 2027, 7 PM onwards.">
+<meta name="theme-color" content="#0a1124">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harikrishnan &amp; Niranjana | Wedding Reception">
+<meta property="og:description" content="2 February 2027 · 7 PM onwards — You are lovingly invited.">
+<meta property="og:image" content="https://harikrishnan-weds-niranjana-reception.vercel.app/images/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://harikrishnan-weds-niranjana-reception.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://harikrishnan-weds-niranjana-reception.vercel.app/">
+<link rel="preload" href="fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="beam" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- ===== SPLASH ===== -->
+<section id="splash" aria-label="Invitation cover">
+  <div class="splash-inner">
+    <p class="eyebrow s-in" style="--d:.2s"><i></i>Wedding Reception<i></i></p>
+    <svg class="ring s-in" style="--d:.45s" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+      <g class="ring-a"><circle cx="100" cy="100" r="92" stroke-dasharray="2 7"/><circle cx="100" cy="100" r="80" opacity=".6"/></g>
+      <g class="ring-b"><path d="M100 14v18M100 168v18M14 100h18M168 100h18M39 39l13 13M148 148l13 13M161 39l-13 13M52 148l-13 13" opacity=".8"/></g>
+      <g class="star"><path d="M100 52c3 29 19 45 48 48-29 3-45 19-48 48-3-29-19-45-48-48 29-3 45-19 48-48z" fill="currentColor" fill-opacity=".14"/></g>
+    </svg>
+    <h1 class="script splash-names s-in" style="--d:.7s"><span id="spGroom"></span><br><em>&amp;</em> <span id="spBride"></span></h1>
+    <p class="splash-sub s-in" style="--d:.95s">You are cordially invited</p>
+    <button id="openBtn" class="btn-gold s-in" style="--d:1.15s" type="button">Open Invitation</button>
+  </div>
+</section>
+
+<!-- ===== HERO ===== -->
+<header id="hero">
+  <div class="hero-inner">
+    <p class="eyebrow h-in" style="--d:.1s"><i></i>Wedding Reception<i></i></p>
+    <h2 class="script hero-names" id="heroNames" aria-label=""></h2>
+    <div class="rule h-in" style="--d:1.2s"></div>
+    <p class="lab h-in" style="--d:1.3s" id="hDay"></p>
+    <p class="big-date h-in" style="--d:1.4s" id="hNum"></p>
+    <p class="lab lab-ink h-in" style="--d:1.6s" id="hMonth"></p>
+    <p class="time-pill h-in" style="--d:1.8s" id="hTime"></p>
+    <p class="tag h-in" style="--d:2s" id="hTag"></p>
+    <a class="cue h-in" style="--d:2.4s" href="#details" aria-label="Scroll to details"><span></span></a>
+  </div>
+</header>
+
+<main>
+  <!-- ===== DETAILS ===== -->
+  <section class="sec" id="details">
+    <div class="card reveal">
+      <div class="row r1"><span class="lab">Date</span><span class="val" id="dDate"></span></div>
+      <div class="hr"></div>
+      <div class="row r2"><span class="lab">Time</span><span class="val" id="dTime"></span></div>
+      <div class="hr"></div>
+      <div class="row r3"><span class="lab">Venue</span><span class="val" id="dVenue"></span><span class="val-sub" id="dPlace"></span></div>
+      <a class="btn-gold" id="dir" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="sec" id="contact">
+    <p class="eyebrow reveal"><i></i>Get in touch<i></i></p>
+    <h2 class="h2 reveal">For any enquiries</h2>
+    <div class="card contact reveal">
+      <p class="c-name" id="cName"></p>
+      <p class="c-num" id="cNum"></p>
+      <div class="c-btns"><a class="btn-gold" id="cCall" href="#">Call</a><a class="btn-line" id="cWa" href="#" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer">
+  <p class="blessing reveal" id="fBless"></p>
+  <p class="hashtag reveal" id="fTag"></p>
+  <button class="btn-line reveal" id="share" type="button">Share Invitation</button>
+  <p class="fine reveal" id="fNames"></p>
+</footer>
+
+<button id="soundBtn" class="sound" type="button" aria-pressed="false" hidden><b aria-hidden="true">♪</b><span>Sound off</span></button>
+
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
