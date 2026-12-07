@@ -29,7 +29,7 @@
   $('#dDate').textContent = C.dateLabel;
   $('#dTime').textContent = C.timeLabel;
   $('#dVenue').textContent = C.venueName;
-  $('#dPlace').textContent = C.venuePlace || '';
+  if (C.venuePlace) $('#dPlace').textContent = C.venuePlace; else $('#dPlace').hidden = true;
   $('#dir').href = C.mapLink;
   $('#fBless').textContent = C.blessing;
   $('#fTag').textContent = C.hashtag;

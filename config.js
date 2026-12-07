@@ -9,10 +9,8 @@ window.INVITE = {
   timeLabel: "7:00 PM onwards",
   tagline: ["An evening of celebration", "with family and friends"],
 
-  /* TODO: replace with the real venue name and place */
-  venueName: "Reception Venue",
-  venuePlace: "See the map for the location",
-  mapLink: "https://share.google/4Amd1aJBQCwn1Leq8",
+  venueName: "CIAL Golf Course",
+  mapLink: "https://maps.app.goo.gl/26aKAUG8PLrpBLVt6",
 
   hashtag: "#HarikrishnanNiranjanaWedding",
   blessing: "With the blessings of our families",
