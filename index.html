@@ -26,15 +26,26 @@
 
 <!-- ===== SPLASH ===== -->
 <section id="splash" aria-label="Invitation cover">
+  <div class="beam beam-s" aria-hidden="true"></div>
+  <div class="twinkles" id="twinkles" aria-hidden="true"></div>
   <div class="splash-inner">
     <p class="eyebrow s-in" style="--d:.2s"><i></i>Wedding Reception<i></i></p>
-    <svg class="ring s-in" style="--d:.45s" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
-      <g class="ring-a"><circle cx="100" cy="100" r="92" stroke-dasharray="2 7"/><circle cx="100" cy="100" r="80" opacity=".6"/></g>
-      <g class="ring-b"><path d="M100 14v18M100 168v18M14 100h18M168 100h18M39 39l13 13M148 148l13 13M161 39l-13 13M52 148l-13 13" opacity=".8"/></g>
-      <g class="star"><path d="M100 52c3 29 19 45 48 48-29 3-45 19-48 48-3-29-19-45-48-48 29-3 45-19 48-48z" fill="currentColor" fill-opacity=".14"/></g>
+    <svg class="cheers s-in" style="--d:.45s" viewBox="0 0 200 140" fill="none" stroke="#d9bf8c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs><linearGradient id="champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3b0"/><stop offset="1" stop-color="#c9a869"/></linearGradient></defs>
+      <g transform="translate(79 18)"><g class="fl fl-l">
+        <path d="M-10 6L-6.5 60Q-5 70 0 72Q5 70 6.5 60L10 6Z" fill="rgba(217,191,140,.1)"/>
+        <path d="M-8.6 24L-6.4 60Q-5 70 0 72Q5 70 6.4 60L8.6 24Z" fill="url(#champ)" fill-opacity=".6" stroke="none"/>
+        <circle class="bub b1" cx="-2" cy="58" r="1.4" fill="#fff4d6" stroke="none"/><circle class="bub b2" cx="2" cy="62" r="1.1" fill="#fff4d6" stroke="none"/><circle class="bub b3" cx="0" cy="54" r="1.2" fill="#fff4d6" stroke="none"/>
+        <path d="M0 72V108M-13 110Q0 105 13 110"/></g></g>
+      <g transform="translate(121 18)"><g class="fl fl-r">
+        <path d="M-10 6L-6.5 60Q-5 70 0 72Q5 70 6.5 60L10 6Z" fill="rgba(217,191,140,.1)"/>
+        <path d="M-8.6 24L-6.4 60Q-5 70 0 72Q5 70 6.4 60L8.6 24Z" fill="url(#champ)" fill-opacity=".6" stroke="none"/>
+        <circle class="bub b2" cx="2" cy="58" r="1.4" fill="#fff4d6" stroke="none"/><circle class="bub b3" cx="-2" cy="62" r="1.1" fill="#fff4d6" stroke="none"/><circle class="bub b1" cx="0" cy="55" r="1.2" fill="#fff4d6" stroke="none"/>
+        <path d="M0 72V108M-13 110Q0 105 13 110"/></g></g>
+      <g class="clink" transform="translate(100 22)" stroke="none" fill="#fff4d6"><path d="M0-15Q1 -1 15 0Q1 1 0 15Q-1 1 -15 0Q-1 -1 0-15Z"/><path d="M-22-14l1 4 4 1-4 1-1 4-1-4-4-1 4-1z" opacity=".8"/><path d="M22-16l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" opacity=".8"/></g>
     </svg>
     <h1 class="script splash-names s-in" style="--d:.7s"><span id="spGroom"></span><br><em>&amp;</em> <span id="spBride"></span></h1>
-    <p class="splash-sub s-in" style="--d:.95s">You are cordially invited</p>
+    <p class="splash-sub s-in" style="--d:.95s">Join us for an evening of celebration</p>
     <button id="openBtn" class="btn-gold s-in" style="--d:1.15s" type="button">Open Invitation</button>
   </div>
 </section>

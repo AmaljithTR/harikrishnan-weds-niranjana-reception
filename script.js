@@ -6,6 +6,16 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var names = C.groom.short + ' & ' + C.bride.short;
 
+  /* ---------- cover twinkles ---------- */
+  (function () {
+    var box = document.getElementById('twinkles'), n = innerWidth < 600 ? 26 : 48;
+    for (var i = 0; i < n; i++) {
+      var e = document.createElement('i'), sz = 3 + Math.random() * 9;
+      e.style.cssText = 'left:' + (Math.random() * 100).toFixed(1) + '%;top:' + (Math.random() * 100).toFixed(1) + '%;--s:' + sz.toFixed(1) + 'px;--t:' + (2 + Math.random() * 3).toFixed(1) + 's;--d:' + (Math.random() * 4).toFixed(1) + 's';
+      box.appendChild(e);
+    }
+  })();
+
   /* ---------- text ---------- */
   $('#spGroom').textContent = C.groom.short;
   $('#spBride').textContent = C.bride.short;

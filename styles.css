@@ -40,16 +40,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 @keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
 
 /* splash */
-#splash{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 60% at 50% 40%,#17235a 0%,#0a1124 75%);clip-path:circle(150% at 50% 50%);text-align:center;padding:24px}
+#splash{overflow:hidden;position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 60% at 50% 40%,#17235a 0%,#0a1124 75%);clip-path:circle(150% at 50% 50%);text-align:center;padding:24px}
 #splash.gone{clip-path:circle(0% at 50% 50%);transition:clip-path 1.2s cubic-bezier(.75,0,.2,1) .45s}
 #splash.opening .splash-inner{opacity:0;transform:scale(.9) translateY(-14px);transition:opacity .6s,transform .6s}
-.splash-inner{display:flex;flex-direction:column;align-items:center;gap:18px;max-width:420px}
-.ring{width:150px;height:150px;color:var(--gold)}
-.ring-a{transform-origin:100px 100px;animation:spin 40s linear infinite}
-.ring-b{transform-origin:100px 100px;animation:spin 28s linear infinite reverse}
-.star{transform-origin:100px 100px;animation:pulse 3.4s ease-in-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes pulse{50%{transform:scale(1.18);opacity:.7}}
+.splash-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px;max-width:420px}
+.cheers{width:190px;height:133px;overflow:visible}
+.fl{transform-origin:0 108px}
+.fl-l{animation:clinkL 3.6s ease-in-out infinite}
+.fl-r{animation:clinkR 3.6s ease-in-out infinite}
+@keyframes clinkL{0%,12%{transform:rotate(-9deg)}36%,46%{transform:rotate(8deg)}72%,100%{transform:rotate(-9deg)}}
+@keyframes clinkR{0%,12%{transform:rotate(9deg)}36%,46%{transform:rotate(-8deg)}72%,100%{transform:rotate(9deg)}}
+.clink{transform-box:fill-box;transform-origin:center;opacity:0;animation:flash 3.6s ease-out infinite}
+@keyframes flash{0%,35%{opacity:0;transform:scale(.2)}41%{opacity:1;transform:scale(1.15)}62%{opacity:0;transform:scale(1.5)}100%{opacity:0}}
+.bub{animation:fizz 2.2s ease-in infinite}
+.b2{animation-delay:.7s}.b3{animation-delay:1.3s}
+@keyframes fizz{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-30px)}}
+.beam-s{z-index:0;opacity:1}
+.twinkles{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.twinkles i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff4d6 0,rgba(255,236,176,.6) 35%,transparent 70%);opacity:0;animation:tw var(--t) ease-in-out var(--d) infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
 .splash-names{font-size:clamp(46px,13vw,66px);line-height:1.08;color:var(--ink)}
 .splash-names em{font-style:normal;font-size:.55em;color:var(--gold)}
 .splash-sub{font-style:italic;color:var(--mut);font-size:20px}
