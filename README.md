@@ -7,7 +7,7 @@ Everything lives in `config.js`: date, time, venue name/place, directions link, 
 **To do:** set `venueName` and `venuePlace` once the venue is confirmed.
 
 ## Deploy
-Push to GitHub and import the repo in Vercel (framework: Other, no build command). Update the `og:` URLs in `index.html` if the Vercel address differs from `harikrishnan-niranjana-receptiion.vercel.app`.
+Push to GitHub and import the repo in Vercel (framework: Other, no build command). Update the `og:` URLs in `index.html` if the Vercel address differs from `harikrishnan-niranjana-reception.vercel.app`.
 
 ## Share preview
 `images/og-card.jpg` (1200×630) is the WhatsApp/social card.
