@@ -48,6 +48,29 @@
     line(C.groom.short, false); line(C.bride.short, true);
   })();
 
+  /* ---------- moments: photos hanging from a fairy-light string ---------- */
+  (function () {
+    var box = $('#strings'), list = C.moments || [];
+    if (!list.length) { $('#moments').hidden = true; return; }
+    var tilt = [-2.6, 2.2, 2.4, -2];
+    box.innerHTML = list.map(function (src, i) {
+      return '<button type="button" class="pol reveal" data-i="' + i + '" style="--tilt:' + tilt[i % 4] + 'deg;--sd:' + (i * .7).toFixed(1) + 's;transition-delay:' + (i * .15).toFixed(2) + 's" aria-label="Open photo ' + (i + 1) + '">' +
+        '<span class="pol-in"><i class="pin"></i><span class="mat"><img src="' + esc(src) + '" alt="' + esc(names) + ', photo ' + (i + 1) + '" loading="lazy" decoding="async"></span></span></button>';
+    }).join('');
+    var lb = $('#lightbox'), lbImg = $('img', lb), cur = 0;
+    function show(i) { cur = (i + list.length) % list.length; lbImg.src = list[cur]; lb.hidden = false; }
+    box.addEventListener('click', function (e) { var b = e.target.closest('.pol'); if (b) show(+b.dataset.i); });
+    $('.prev', lb).onclick = function (e) { e.stopPropagation(); show(cur - 1); };
+    $('.next', lb).onclick = function (e) { e.stopPropagation(); show(cur + 1); };
+    lb.onclick = function (e) { if (e.target === lb || e.target.classList.contains('lb-close')) lb.hidden = true; };
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') lb.hidden = true;
+      if (e.key === 'ArrowLeft') show(cur - 1);
+      if (e.key === 'ArrowRight') show(cur + 1);
+    });
+  })();
+
   /* ---------- share ---------- */
   var shareBtn = $('#share');
   shareBtn.addEventListener('click', function () {

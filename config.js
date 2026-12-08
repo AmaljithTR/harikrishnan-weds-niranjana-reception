@@ -16,5 +16,7 @@ window.INVITE = {
   blessing: "We would be honoured by your presence and seek only your blessings.",
   music: "audio/music.mp3",
 
+  moments: ["images/moment-1.jpg", "images/moment-2.jpg", "images/moment-3.jpg", "images/moment-4.jpg"],
+
   contact: { name: "Anilkumar G", phone: "+919446493573", whatsapp: "919446493573", display: "+91 94464 93573" },
 };
