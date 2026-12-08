@@ -164,3 +164,7 @@ main,footer{position:relative;z-index:2}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
  .h-in,.hero-names .ch,.reveal,.card .row,.card .btn-gold,.s-in{opacity:1;transform:none;filter:none;clip-path:none}
 }
+
+/* designer credit: bottom left corner at the very end of the page */
+#credit{position:absolute;left:16px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;color:var(--mut);font:400 11px/1.6 var(--sans);letter-spacing:.04em;text-decoration:none;opacity:.8}
+#credit:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px;opacity:1}
